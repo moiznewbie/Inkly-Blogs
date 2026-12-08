@@ -12,6 +12,7 @@ const page = () => {
         e.preventDefault();
         await fetch("http://localhost:5000/api/auth/sign-in", {
             method : "POST",
+            credentials: "include",
              headers : {
                 "Content-Type" : "application/json"
             },

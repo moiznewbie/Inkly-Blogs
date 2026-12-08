@@ -17,6 +17,12 @@ export const signUp = async (req, res) =>{
         const newUser = await User.create({name, email, password : hashedPassword});
         console.log(`user created successfully user : ${newUser}`)
         const token = jwt.sign({userId : newUser._id}, JWT_SECRET, {expiresIn: JWT_EXPIRES_IN});
+
+        res.cookie("token", token, {
+            httpOnly : true, 
+            maxAge : 24 * 60 * 60 *1000,
+        });
+
         return res.status(201).json({
             success : true,
             message : "User Created Successfully",
@@ -43,7 +49,11 @@ export const signIn = async (req, res) =>{
             return res.status(401).json({success : false, message : "Incorrect Password, Please Try Again"});
         }
         const token = jwt.sign({userId : user.id}, JWT_SECRET, {expiresIn : JWT_EXPIRES_IN}) ;
-        console.log(token)
+        res.cookie("token", token, {
+            httpOnly : true, 
+            maxAge : 24 * 60 * 60 *1000,
+        });
+        
         res.status(200).json({success : true, data : {user}, message : "User Logged In Successfully", token : token})
     }catch(error) {
         console.log(`following error occurred : ${error}`)

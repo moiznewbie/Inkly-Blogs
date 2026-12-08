@@ -23,6 +23,7 @@ const page = ()=>{
         e.preventDefault();
         await fetch("http://localhost:5000/api/auth/sign-in", {
             method: "POST",
+            credentials: "include",
             headers: {
                 "Content-Type": "application/json"
             },
@@ -46,14 +47,14 @@ const page = ()=>{
                         children: "✦"
                     }, void 0, false, {
                         fileName: "[project]/app/sign-in/page.js",
-                        lineNumber: 28,
+                        lineNumber: 29,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
                         children: "Welcome Back!"
                     }, void 0, false, {
                         fileName: "[project]/app/sign-in/page.js",
-                        lineNumber: 30,
+                        lineNumber: 31,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -61,7 +62,7 @@ const page = ()=>{
                         children: "Sign in to continue to your account."
                     }, void 0, false, {
                         fileName: "[project]/app/sign-in/page.js",
-                        lineNumber: 31,
+                        lineNumber: 32,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
@@ -76,7 +77,7 @@ const page = ()=>{
                                         children: "Email Address"
                                     }, void 0, false, {
                                         fileName: "[project]/app/sign-in/page.js",
-                                        lineNumber: 38,
+                                        lineNumber: 39,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -90,13 +91,13 @@ const page = ()=>{
                                         required: true
                                     }, void 0, false, {
                                         fileName: "[project]/app/sign-in/page.js",
-                                        lineNumber: 39,
+                                        lineNumber: 40,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/sign-in/page.js",
-                                lineNumber: 37,
+                                lineNumber: 38,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -107,7 +108,7 @@ const page = ()=>{
                                         children: "Password"
                                     }, void 0, false, {
                                         fileName: "[project]/app/sign-in/page.js",
-                                        lineNumber: 50,
+                                        lineNumber: 51,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -121,13 +122,13 @@ const page = ()=>{
                                         required: true
                                     }, void 0, false, {
                                         fileName: "[project]/app/sign-in/page.js",
-                                        lineNumber: 51,
+                                        lineNumber: 52,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/sign-in/page.js",
-                                lineNumber: 49,
+                                lineNumber: 50,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -141,14 +142,14 @@ const page = ()=>{
                                                 name: "remember"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/sign-in/page.js",
-                                                lineNumber: 63,
+                                                lineNumber: 64,
                                                 columnNumber: 29
                                             }, ("TURBOPACK compile-time value", void 0)),
                                             "Remember me"
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/sign-in/page.js",
-                                        lineNumber: 62,
+                                        lineNumber: 63,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -156,13 +157,13 @@ const page = ()=>{
                                         children: "Forgot password?"
                                     }, void 0, false, {
                                         fileName: "[project]/app/sign-in/page.js",
-                                        lineNumber: 67,
+                                        lineNumber: 68,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/sign-in/page.js",
-                                lineNumber: 61,
+                                lineNumber: 62,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -171,13 +172,13 @@ const page = ()=>{
                                 children: "Sign In →"
                             }, void 0, false, {
                                 fileName: "[project]/app/sign-in/page.js",
-                                lineNumber: 72,
+                                lineNumber: 73,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0))
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/sign-in/page.js",
-                        lineNumber: 35,
+                        lineNumber: 36,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0)),
                     login.message && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -185,7 +186,7 @@ const page = ()=>{
                         children: login.message
                     }, void 0, false, {
                         fileName: "[project]/app/sign-in/page.js",
-                        lineNumber: 79,
+                        lineNumber: 80,
                         columnNumber: 21
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -198,29 +199,29 @@ const page = ()=>{
                                 children: "Create Account"
                             }, void 0, false, {
                                 fileName: "[project]/app/sign-in/page.js",
-                                lineNumber: 85,
+                                lineNumber: 86,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0))
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/sign-in/page.js",
-                        lineNumber: 83,
+                        lineNumber: 84,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/sign-in/page.js",
-                lineNumber: 26,
+                lineNumber: 27,
                 columnNumber: 13
             }, ("TURBOPACK compile-time value", void 0))
         }, void 0, false, {
             fileName: "[project]/app/sign-in/page.js",
-            lineNumber: 25,
+            lineNumber: 26,
             columnNumber: 3
         }, ("TURBOPACK compile-time value", void 0))
     }, void 0, false, {
         fileName: "[project]/app/sign-in/page.js",
-        lineNumber: 24,
+        lineNumber: 25,
         columnNumber: 10
     }, ("TURBOPACK compile-time value", void 0));
 };

@@ -1,15 +1,16 @@
 import jwt from "jsonwebtoken";
 import User from "../models/user.model.js";
+import { JWT_SECRET } from "../config/env.js";
 
 const authorizationMiddleware = (req, res, next) => {
     try{
-        let token
-        if(req.headers.authorization && req.headers.authorization.startsWith("Bearer")){
-            token = req.headers.authorization.split(' ');
+        let token = req.cookies.token;
+        if(!token){
+            return res.status(401).json({message : "Please Sign In first", success : false});
         }
-        const decoded = jwt.decode(token);
-        console.log(token)
-        const userId = 
+        const decoded = jwt.verify(token, JWT_SECRET);
+        req.user = decoded
+        console.log(req.user)
         next();
     }catch(error){
         console.log("error occurred");

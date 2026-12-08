@@ -15,8 +15,10 @@ const page = () => {
         e.preventDefault(); 
         await fetch("http://localhost:5000/api/auth/sign-up", {
             method : "POST",
+            credentials: "include",
             headers : {
                 "Content-Type" : "application/json"
+
             },
             body : JSON.stringify({ name,  email,  password })
         }).then( async (response) =>{
