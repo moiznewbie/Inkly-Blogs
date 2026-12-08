@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Moiz/Desktop/blogging-app/main/app/page.js"],"sourcesContent":["import Image from \"next/image\";\nimport Link from \"next/link\";\nconst app  = () =>{\n  return <></>\n}\n\nexport default app;"],"names":["app"],"mappings":";;;;;AACA;;;;AACA,MAAMA,MAAO;IACX,qBAAO;;;;;AACT;uCAEeA"}}]
+}

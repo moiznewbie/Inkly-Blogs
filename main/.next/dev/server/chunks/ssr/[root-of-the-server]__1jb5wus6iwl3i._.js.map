@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Moiz/Desktop/blogging-app/main/app/api/blogs/page.js"],"sourcesContent":["const page = (req, res) =>{\r\n    res.status(200).json({success : \"this is an api\"})\r\n}\r\n\r\nexport default page;"],"names":["page","req","res","status","json","success"],"mappings":";;;;AAAA,MAAMA,OAAO,CAACC,KAAKC;IACfA,IAAIC,MAAM,CAAC,KAAKC,IAAI,CAAC;QAACC,SAAU;IAAgB;AACpD;uCAEeL"}}]
+}
